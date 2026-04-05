@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Docker Todo Form</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; background: #f4f7f6; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-top: 50px; }
+        input { display: block; margin-bottom: 10px; width: 100%; padding: 8px; }
+        button { background: #007bff; color: white; border: none; padding: 10px; cursor: pointer; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Add To-Do (Dockerized)</h2>
+        <form action="/submit" method="POST">
+            <input type="text" name="itemName" placeholder="Item Name" required>
+            <input type="text" name="itemDescription" placeholder="Description" required>
+            <input type="text" name="itemId" placeholder="Item ID">
+            <input type="text" name="itemUUID" placeholder="Item UUID">
+            <input type="text" name="itemHash" placeholder="Item Hash">
+            <button type="submit">Submit to Flask</button>
+        </form>
+    </div>
+</body>
+</html>
